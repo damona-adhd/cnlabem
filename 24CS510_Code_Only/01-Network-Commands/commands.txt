@@ -1,0 +1,27 @@
+# Computer Networks Lab - Network Commands
+
+## Windows
+hostname
+ipconfig /all
+netstat -an
+netstat -e
+netstat -r
+netstat -s -p ip
+netstat -s -p ipv6
+
+## macOS
+hostname
+ifconfig
+route -n get default
+netstat -an
+netstat -ib
+netstat -rn
+netstat -s
+
+## Linux
+hostname
+ip addr
+ip route
+ss -tan
+ip -s link
+netstat -s

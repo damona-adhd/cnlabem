@@ -1,0 +1,8 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+
+# NS2 generated output
+*.tr
+*.dat
